@@ -1,0 +1,1 @@
+# alxpanel-locale

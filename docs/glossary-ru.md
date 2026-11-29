@@ -67,12 +67,18 @@ the terms below agree with it.
   e.g. «ядер: :count», «использовано процессов: :count из :limit», even if
   the three forms then read the same.
 - **Phrases in placeholders**: weekday and month names arrive in the
-  nominative («понедельник», «январь»). Do not put them where Russian needs
-  another case; use a «label: value» shape: `At :time on day :day of :month`
-  → «В :time, :day-го числа, месяц: :month»; `At :time on :weekday` →
-  «В :time, день недели: :weekday». The same for `:feature`, `:link`,
-  `:files`, `:time` and other placeholders that receive translated words:
-  «Включить: :feature», «См. страницу: :link».
+  nominative («понедельник», «январь»), and cron values can be raw ranges or
+  lists («1-5», «1,15»). Do not put them where Russian needs another case or
+  an ending; use a «label: value» shape: `At :time on day :day of :month`
+  → «В :time, день месяца: :day, месяц: :month»; `At :time on :weekday` →
+  «В :time, день недели: :weekday»; `…, only if it is a :weekday` →
+  «…, только если день недели: :weekday». Every cron schedule sentence uses
+  these three labels. The same for `:feature`, `:link`, `:files`, `:time`
+  and other placeholders that receive translated words: «Включить:
+  :feature», «См. страницу: :link».
+- **Owner pickers** (`Sites of`, `Jobs of`, `Valkey of` …) are questions
+  with «Чей / Чья / Чьи», agreeing with the noun: «Чьи сайты», «Чьи
+  задания», «Чей Valkey».
 - **Status words** are short adjectives or participles that agree with what
   they describe (see the gender column below): an account «активен /
   приостановлен», a site «активен», a task «выполняется / завершена», a

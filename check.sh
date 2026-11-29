@@ -10,7 +10,8 @@
 # "<file>: <key>: <reason>"; with GITHUB_ACTIONS=true each is also printed as
 # a GitHub "::error" annotation.
 #
-# Exit 0: no findings (also with no packs). Exit 1: any finding. Exit 2: php,
+# Exit 0: no findings (also with no packs; locales/ itself must exist, and
+# may hold only .gitkeep). Exit 1: any finding. Exit 2: php,
 # en.json or validate.php is missing.
 #
 # File names follow the panel's pack build (tools/i18n/lib-lang.sh): only
@@ -94,7 +95,9 @@ name_reason() {
 good=()
 if [ -L locales ] || { [ -e locales ] && [ ! -d locales ]; }; then
   finding locales "locales: -: bad file name"
-elif [ -d locales ]; then
+elif [ ! -e locales ]; then
+  finding locales "locales: -: no locales folder"
+else
   entries=$(mktemp "${TMPDIR:-/tmp}/check-packs.XXXXXX") || usage_fail "cannot create a temporary file"
   trap 'rm -f "$entries"' EXIT
   find locales -mindepth 1 -print0 | LC_ALL=C sort -z > "$entries"

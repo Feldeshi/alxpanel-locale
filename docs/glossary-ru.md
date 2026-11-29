@@ -137,7 +137,7 @@ Gender: м. masculine, ж. feminine, ср. neuter; мн. plural only.
 | create | создать | `Create plan` → «Создать тариф» |
 | credentials | учетные данные (мн.) | `Cloudflare credentials` → «Учетные данные Cloudflare» |
 | cron, cron job | задание cron (ср.), мн. задания cron | `root cron` → «cron root» |
-| custom | свой / пользовательский | `Custom rules` → «Свои правила»; `Custom…` (choice) → «Другое…» |
+| custom | свой / пользовательский | `Custom rules` → «Пользовательские правила» (and «Пользовательское правило …» in its messages); `Custom…` (choice) → «Другое…» |
 | customer | клиент (м.) | the hosting customer; `customer panel` → «панель клиента» |
 | dashboard | инфопанель (ж.) | Filament's name for the Dashboard page; `Dashboard → Restart PHP-FPM` → «Инфопанель → Перезапустить PHP-FPM» |
 | database | база данных (ж.), мн. базы данных | «БД» only in tight labels (`DB busy` → «БД занята») |

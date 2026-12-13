@@ -393,6 +393,7 @@
     },
     ":count cron job failed its last run|:count cron jobs failed their last run": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": true
@@ -650,6 +651,13 @@
         ],
         "plural": true
     },
+    ":count process was stopped to keep within it|:count processes were stopped to keep within it": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     ":count queued|:count queued": {
         "panels": [
             "admin",
@@ -723,6 +731,7 @@
     },
     ":count suspicious file found|:count suspicious files found": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": true
@@ -787,12 +796,14 @@
     },
     ":domain could not be deleted": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
     },
     ":domain could not be set up": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -1266,6 +1277,13 @@
         ],
         "plural": false
     },
+    "A confirmation link was sent to :address.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "A copy is being made: :site": {
         "panels": [
             "customer"
@@ -1431,6 +1449,13 @@
     "A resource limits update is already in progress": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "A restore failed": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -1959,6 +1984,13 @@
         ],
         "plural": false
     },
+    "Address confirmed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Address of the copy": {
         "panels": [
             "admin",
@@ -1981,6 +2013,13 @@
         "plural": false
     },
     "Addresses can be banned only in a running jail managed here.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Addresses cannot be confirmed on this server yet.": {
         "panels": [
             "admin",
             "customer"
@@ -3151,6 +3190,7 @@
     },
     "Browsers warn visitors until it is renewed": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -3334,6 +3374,13 @@
         ],
         "plural": false
     },
+    "Certificate failed, expiring or expired": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Certificate for :domain expires soon": {
         "panels": [
             "admin",
@@ -3362,6 +3409,7 @@
     },
     "Certificate request for :domain failed": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -3400,6 +3448,13 @@
         "plural": false
     },
     "Change PHP version": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Change address": {
         "panels": [
             "admin",
             "customer"
@@ -3745,6 +3800,13 @@
         ],
         "plural": false
     },
+    "Choose what you want to hear about.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Choose what you want to hear about. Messages go to :address.": {
         "panels": [
             "admin",
@@ -3759,6 +3821,20 @@
         ],
         "plural": false
     },
+    "Choose what you want to hear about. Nothing is sent until your account email address is confirmed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Choose what you want to hear about. Your account has no email address that can receive messages.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Choose where the bundles go.": {
         "panels": [
             "admin"
@@ -3766,6 +3842,12 @@
         "plural": false
     },
     "Choose your email address and a new password to replace the one-time password.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Clear": {
         "panels": [
             "admin"
         ],
@@ -4049,6 +4131,27 @@
     "Confirm the overwrite to restore in place. Nothing was restored.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Confirm this address": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Confirm your address": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Confirm your address for notifications": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -4652,6 +4755,13 @@
         ],
         "plural": false
     },
+    "Cron jobs failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Cron jobs, certificates and backup schedules are not copied.": {
         "panels": [
             "admin",
@@ -4747,6 +4857,19 @@
         ],
         "plural": false
     },
+    "Customer messages in the last 24 hours: :sent sent, :failed failed, :skipped skipped.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Customer messages need a link to the panel: enter the panel address on this page, or give the panel a trusted certificate on the Panel TLS page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Customer sign-in is off while this server is being restored.": {
         "panels": [
             "admin",
@@ -4791,6 +4914,24 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Customers may now receive notifications by email.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Customers may receive notifications through this": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Customers no longer receive notifications by email.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -5109,6 +5250,13 @@
         ],
         "plural": false
     },
+    "Delete files you no longer need or ask for a larger plan": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Delete ini file": {
         "panels": [
             "admin",
@@ -5397,6 +5545,13 @@
         ],
         "plural": false
     },
+    "Disk space or file limit filling up": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Disk usage could not be read; try again shortly.": {
         "panels": [
             "customer"
@@ -5631,7 +5786,8 @@
     },
     "Email address": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -5888,6 +6044,13 @@
         ],
         "plural": false
     },
+    "Enter a valid email address.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Enter a valid hostname, like :example.": {
         "panels": [
             "admin",
@@ -5931,6 +6094,13 @@
         "plural": false
     },
     "Enter the mail server as a host name or an IP address.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Enter the panel address as :scheme followed by a host name or an IP address and an optional port, such as :example.": {
         "panels": [
             "admin",
             "customer"
@@ -7020,6 +7190,7 @@
     },
     "Free some space or ask for a larger plan": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -7498,6 +7669,13 @@
         ],
         "plural": false
     },
+    "If you did not expect this message, ignore it: nothing is sent to this address until it is confirmed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Ignore list": {
         "panels": [
             "admin",
@@ -7770,6 +7948,13 @@
         ],
         "plural": false
     },
+    "It has expired, was already used or was replaced by a newer one. Ask for a new message in your profile on the panel.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "It may be overridden by another file, or it failed to start.": {
         "panels": [
             "admin",
@@ -7792,6 +7977,7 @@
     },
     "It was not renewed automatically": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -8215,6 +8401,24 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Links in messages lead here. Leave it empty to use the host name of the panel's trusted certificate.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Links in messages now lead to :address.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Links then work only if something in front of the panel, such as a reverse proxy or a router, forwards port :port to it.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -8836,6 +9040,33 @@
         ],
         "plural": false
     },
+    "Memory limit reached": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Messages carry no link to the panel until it has an address.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Messages keep going where they go now until you open the link we send to the new address.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Messages will go to your account email address again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Metrics sampling has stopped": {
         "panels": [
             "admin",
@@ -9177,6 +9408,13 @@
         "plural": false
     },
     "New database user": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "New files cannot be created until you delete some": {
         "panels": [
             "admin",
             "customer"
@@ -10257,6 +10495,13 @@
         ],
         "plural": false
     },
+    "Notifications are not available on this server yet.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Notifications are not being delivered": {
         "panels": [
             "admin",
@@ -10272,6 +10517,20 @@
         "plural": false
     },
     "Notifications by email are working.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Notifications from the hosting panel can now be sent to this address:": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Notifications from the hosting panel will be sent to this address:": {
         "panels": [
             "admin",
             "customer"
@@ -10717,6 +10976,7 @@
     },
     "Open the Certificate tab to retry": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -10741,6 +11001,7 @@
     },
     "Open the site to see the error": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -10753,6 +11014,13 @@
         "plural": false
     },
     "Open these ports to everyone?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Open this link to confirm the address:": {
         "panels": [
             "admin",
             "customer"
@@ -11123,7 +11391,19 @@
         ],
         "plural": false
     },
+    "Panel address cleared.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Panel address now": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Panel address saved.": {
         "panels": [
             "admin"
         ],
@@ -12803,6 +13083,7 @@
     },
     "Review in the malware scanner": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -13551,6 +13832,7 @@
     },
     "See the output on the Cron jobs page": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -13609,6 +13891,27 @@
     "Send a test message": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Send again": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Send confirmation link": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Send messages to another address": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -13710,6 +14013,13 @@
     "Server settings": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Server time (:zone)": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -13816,6 +14126,13 @@
         "plural": false
     },
     "Set up": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Set up and save the email settings before opening them to customers.": {
         "panels": [
             "admin",
             "customer"
@@ -14013,6 +14330,13 @@
         ],
         "plural": false
     },
+    "Sign-in from a new address": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Sign-in from a new address: :login": {
         "panels": [
             "admin",
@@ -14060,6 +14384,13 @@
         "plural": false
     },
     "Site copy": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Site could not be set up or deleted": {
         "panels": [
             "admin",
             "customer"
@@ -14552,6 +14883,12 @@
         ],
         "plural": false
     },
+    "Such a proxy may record address confirmation links in its own log: only the panel's own web server keeps them out of its log.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Suggest values": {
         "panels": [
             "admin",
@@ -14628,6 +14965,13 @@
     "Suspends the account and flags it for review.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Suspicious files found": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -15088,6 +15432,13 @@
         ],
         "plural": false
     },
+    "The account :account on the hosting panel at :panel asked to send its notifications to this address.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The account :name has not been rebuilt yet. Release it once its rebuild is done.": {
         "panels": [
             "admin",
@@ -15391,12 +15742,14 @@
     },
     "The certificate for :domain expires on :date": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
     },
     "The certificate for :domain has expired": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -16017,6 +16370,7 @@
     },
     "The last backup of :target failed": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -16036,6 +16390,20 @@
     },
     "The last key change was not applied: a key you added may not work yet and a key you removed may still work.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "The last message could not be delivered to :address.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The last message could not be delivered.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -16066,6 +16434,13 @@
             "customer"
         ],
         "plural": false
+    },
+    "The link works for :count hour.|The link works for :count hours.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
     },
     "The list below is from the last successful check, :age.": {
         "panels": [
@@ -16338,6 +16713,20 @@
     "The panel PostgreSQL was not restarted": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The panel address can be at most 255 characters.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The panel address must start with :scheme.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -16782,6 +17171,13 @@
         "plural": false
     },
     "The restore is stopping. A job already running finishes first.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The restore of :target failed": {
         "panels": [
             "admin",
             "customer"
@@ -17747,6 +18143,12 @@
         ],
         "plural": false
     },
+    "This address uses port :port, but the panel listens on port :listen.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "This backup cannot be restored in place because, together with the folders it left out, there are more than :max folders to keep, but you can still restore it to the side.": {
         "panels": [
             "admin",
@@ -17921,6 +18323,13 @@
         ],
         "plural": false
     },
+    "This is already your account email address; there is nothing to confirm.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This is message :count within an hour. Further alerts are not sent until an hour has passed.": {
         "panels": [
             "admin",
@@ -17998,6 +18407,13 @@
         "plural": false
     },
     "This language is not installed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This link no longer works": {
         "panels": [
             "admin",
             "customer"
@@ -18529,12 +18945,33 @@
         ],
         "plural": false
     },
+    "Too many confirmation messages were sent today. Try again tomorrow.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Too many confirmation messages were sent. Try again in an hour.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Too many failed attempts; try again in :count minute.|Too many failed attempts; try again in :count minutes.": {
         "panels": [
             "admin",
             "customer"
         ],
         "plural": true
+    },
+    "Too many messages were sent recently. Try again in an hour.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
     },
     "Too many password tries. Try again in a minute.": {
         "panels": [
@@ -19052,6 +19489,7 @@
     },
     "Uploads and site updates fail until you free some": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -19151,6 +19589,13 @@
         ],
         "plural": false
     },
+    "Use my account email": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Use plan": {
         "panels": [
             "admin"
@@ -19173,6 +19618,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Use the address I'm on now": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -19343,6 +19794,13 @@
         ],
         "plural": false
     },
+    "Waiting for confirmation of :address": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Waiting for the mail server…": {
         "panels": [
             "admin"
@@ -19504,6 +19962,12 @@
         ],
         "plural": false
     },
+    "When on, every customer's messages go out through this mail server and sender.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Where the bundles are stored. Choose a location on another server or service, not on this one.": {
         "panels": [
             "admin"
@@ -19525,6 +19989,12 @@
     "Which user can use which database. Give access from a database's or user's row menu, or with :action above.": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    "While the panel has a self-signed certificate, a customer who opens a link sees the same browser warning as when opening the panel.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -19688,6 +20158,13 @@
         ],
         "plural": false
     },
+    "Your account reached its memory limit": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Your address :address is not on the ignore list. You can add it when you apply.": {
         "panels": [
             "admin"
@@ -19721,12 +20198,28 @@
     },
     "Your disk space is :percent% full": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
     },
     "Your disk space is full": {
         "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your file limit is :percent% used": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your file limit is reached": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false

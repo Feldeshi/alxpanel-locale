@@ -106,6 +106,7 @@ Gender: м. masculine, ж. feminine, ср. neuter; мн. plural only.
 | address | адрес (м.) | `IP address` → «IP-адрес» |
 | admin, administrator | администратор (м.) | `admin panel` → «панель администратора»; lowercase `admin` is a role name: «администратор» |
 | agent | агент (м.) | the privileged server agent: «агент сервера» |
+| alert | оповещение (ср.) | what the panel reports about a problem; the message that carries it is «уведомление» |
 | alias | алиас (м.) | `www alias` → «алиас www» |
 | allow / block (firewall) | разрешить / запретить | `Allow` → «Разрешить», `Block` → «Запретить»; `Blocked source` → «Запрещенный источник» |
 | allowlist | белый список (м.) | `Allowlist this path?` → «Добавить путь в белый список?» |
@@ -208,10 +209,15 @@ Gender: м. masculine, ж. feminine, ср. neuter; мн. plural only.
 | purge (cache) | очистить | `Purge everything` → «Очистить все» |
 | queue, queued | очередь (ж.), в очереди | |
 | quota | квота (ж.) | |
+| rebuild (after a recovery) | воссоздать; воссоздание (ср.) | accounts, sites and databases made again, empty, on the new server; not «восстановить», which is content coming back from backups |
 | reboot | перезагрузка (ж.), перезагрузить | the server; `Reboot needed` → «Нужна перезагрузка» |
+| recovery | восстановление (ср.) | `Recovery mode` → «Режим восстановления»; `After recovery` → «После восстановления»; `End recovery` → «Завершить восстановление»; `lost server` → «утраченный сервер» |
+| recovery bundle, bundle | архив восстановления (м.), архив | not «пакет», which is a package; its `location` → «расположение»; `recovery sheet` → «лист восстановления», `recovery key` → «ключ восстановления» |
+| held, on hold (after a recovery) | отложен / удерживается | an item waiting for the admin's decision is «отложенный пункт»; a backup schedule on hold «удерживается»; not «приостановлен», which is a suspended account |
 | record | запись (ж.) | DNS record |
 | refresh | обновить | page or data; not a software update |
 | release | выпуск (м.), релиз (м.) | `Release notes` → «Примечания к выпуску» |
+| release (an account after a recovery) | вернуть в работу | `Release` → «Вернуть в работу»; its cron jobs, processes and backups run again |
 | reload | перезагрузить конфигурацию | service reload; `Reloading` → «Перезагрузка конфигурации» |
 | remote access | удаленный доступ (м.) | |
 | remove | удалить / убрать | «удалить» when the thing is gone; «убрать» when it only leaves a list (`Remove from list` → «Убрать из списка») |
